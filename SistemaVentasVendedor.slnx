@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../SistemaVentasVendedor/SistemaVentasVendedor/SistemaVentasVendedor.csproj" Id="e54f43a3-d28b-40d2-a734-102ea95ae826" />
   <Project Path="VentasAPI/VentasAPI.csproj" />
 </Solution>

@@ -1,0 +1,5 @@
+USE VentasDB;
+GO
+
+SELECT * FROM Ventas
+ORDER BY IdVenta DESC;

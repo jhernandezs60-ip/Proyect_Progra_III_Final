@@ -1,0 +1,17 @@
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\bin\Debug\net10.0-windows\VentasVendedorFrontend.exe
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\bin\Debug\net10.0-windows\VentasVendedorFrontend.deps.json
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\bin\Debug\net10.0-windows\VentasVendedorFrontend.runtimeconfig.json
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\bin\Debug\net10.0-windows\VentasVendedorFrontend.dll
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\bin\Debug\net10.0-windows\VentasVendedorFrontend.pdb
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.Form1.resources
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.csproj.GenerateResource.cache
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.AssemblyInfoInputs.cache
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.AssemblyInfo.cs
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.csproj.CoreCompileInputs.cache
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.sourcelink.json
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.dll
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\refint\VentasVendedorFrontend.dll
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.pdb
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\VentasVendedorFrontend.genruntimeconfig.cache
+C:\Users\Kevin\Downloads\Proyecto_Carpio\VentasVendedorFrontend\VentasVendedorFrontend\obj\Debug\net10.0-windows\ref\VentasVendedorFrontend.dll

@@ -96,6 +96,32 @@
   },
   {
     "ContainingType": "VentasAPI.Controllers.VentasController",
+    "Method": "ObtenerVentas",
+    "RelativePath": "api/Ventas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VentasAPI.Controllers.VentasController",
+    "Method": "RegistrarVenta",
+    "RelativePath": "api/Ventas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "VentasAPI.Controllers.VentasController\u002BRegistrarVentaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VentasAPI.Controllers.VentasController",
     "Method": "ObtenerVentaPorId",
     "RelativePath": "api/Ventas/{id}",
     "HttpMethod": "GET",
@@ -138,7 +164,7 @@
   },
   {
     "ContainingType": "VentasAPI.Controllers.VentasController",
-    "Method": "RegistrarVenta",
+    "Method": "RegistrarVentaConRuta",
     "RelativePath": "api/Ventas/registrar",
     "HttpMethod": "POST",
     "IsController": true,
@@ -146,7 +172,7 @@
     "Parameters": [
       {
         "Name": "request",
-        "Type": "VentasAPI.DTOs.VentaRequest",
+        "Type": "VentasAPI.Controllers.VentasController\u002BRegistrarVentaRequest",
         "IsRequired": true
       }
     ],
@@ -156,6 +182,16 @@
     "ContainingType": "VentasAPI.Controllers.VentasController",
     "Method": "ObtenerResumen",
     "RelativePath": "api/Ventas/resumen",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VentasAPI.Controllers.VentasController",
+    "Method": "ObtenerResumenGeneral",
+    "RelativePath": "api/Ventas/resumen-general",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "sikWrFzzr3M=",
+  "dgSpecHash": "K3/ovjt9lw0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\VentasAPI.csproj",
+  "projectFilePath": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\VentasAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Kevin\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\Kevin\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

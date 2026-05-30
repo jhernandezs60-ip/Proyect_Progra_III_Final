@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VentasAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e17fb9e706bd7ca4bd4e050d8dc01539f06c3002")]
 [assembly: System.Reflection.AssemblyProductAttribute("VentasAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VentasAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

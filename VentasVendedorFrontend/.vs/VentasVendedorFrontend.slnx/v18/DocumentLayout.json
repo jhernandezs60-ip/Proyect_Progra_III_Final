@@ -1,21 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\",
+  "WorkspaceRootPath": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasvendedorfrontend\\ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasvendedorfrontend\\ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|solutionrelative:ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasvendedorfrontend\\ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|solutionrelative:ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasvendedorfrontend\\ventasvendedorfrontend\\frmlogin.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "AbsoluteMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasvendedorfrontend\\ventasvendedorfrontend\\frmlogin.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
       "RelativeMoniker": "D:0:0:{91353590-8551-D138-DB6A-336C8F4CB382}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|solutionrelative:ventasvendedorfrontend\\frmlogin.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{46CD0957-EC04-4C61-9C40-59C233AFB927}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{46CD0957-EC04-4C61-9C40-59C233AFB927}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{46CD0957-EC04-4C61-9C40-59C233AFB927}|VentasVendedorFrontend\\VentasVendedorFrontend.csproj|solutionrelative:ventasvendedorfrontend\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -32,9 +32,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "FrmLogin.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
               "RelativeDocumentMoniker": "VentasVendedorFrontend\\FrmLogin.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
               "RelativeToolTip": "VentasVendedorFrontend\\FrmLogin.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -45,34 +45,32 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "FrmLogin.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
               "RelativeDocumentMoniker": "VentasVendedorFrontend\\FrmLogin.cs",
               "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs [Dise\u00F1o]",
-              "RelativeToolTip": "VentasVendedorFrontend\\FrmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T00:49:46.638Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-05-12T00:49:46.638Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "FrmLogin.resx",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.resx",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.resx",
               "RelativeDocumentMoniker": "VentasVendedorFrontend\\FrmLogin.resx",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.resx",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.resx",
               "RelativeToolTip": "VentasVendedorFrontend\\FrmLogin.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2026-05-12T00:43:34.138Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-12T00:43:34.138Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "FrmLogin.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs",
               "RelativeDocumentMoniker": "VentasVendedorFrontend\\FrmLogin.cs",
               "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs [Dise\u00F1o]",
-              "RelativeToolTip": "VentasVendedorFrontend\\FrmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\SistemaVentasVendedor\\VentasVendedorFrontend\\VentasVendedorFrontend\\FrmLogin.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-12T00:41:31.915Z"
             }

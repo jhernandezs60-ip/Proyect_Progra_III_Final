@@ -1,69 +1,84 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\",
+  "WorkspaceRootPath": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\ventasapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\ventasapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{E54F43A3-D28B-40D2-A734-102EA95AE826}|..\\SistemaVentasVendedor\\SistemaVentasVendedor\\SistemaVentasVendedor.csproj|c:\\users\\kevin\\downloads\\sistemaventasvendedor\\sistemaventasvendedor\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\controllers\\vendedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\controllers\\vendedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\ventasapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\ventasapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\ventasapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\ventasapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\services\\comisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\services\\comisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\dtos\\ventarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\dtos\\ventarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\dtos\\vendedorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\dtos\\vendedorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\sistemaventasvendedor.slnx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\sistemaventasvendedor.slnx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\controllers\\vendedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\controllers\\vendedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\services\\comisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\services\\comisionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\dtos\\ventarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\dtos\\ventarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\dtos\\vendedorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\dtos\\vendedorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\models\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\models\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\models\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\migrations\\20260510174231_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\migrations\\20260510174231_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\migrations\\20260510174231_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\source\\repos\\sistemaventasvendedor\\ventasapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|c:\\users\\kevin\\downloads\\proyecto_carpio\\ventasapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{93F75624-5FDC-CBC2-0EE1-2B3891D11E90}|VentasAPI\\VentasAPI.csproj|solutionrelative:ventasapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
@@ -74,39 +89,52 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ComisionService.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Services\\ComisionService.cs",
-              "RelativeDocumentMoniker": "VentasAPI\\Services\\ComisionService.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Services\\ComisionService.cs",
-              "RelativeToolTip": "VentasAPI\\Services\\ComisionService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAcwB4AAAABAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\SistemaVentasVendedor\\SistemaVentasVendedor\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\SistemaVentasVendedor\\SistemaVentasVendedor\\Form1.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\SistemaVentasVendedor\\SistemaVentasVendedor\\Form1.cs",
+              "RelativeToolTip": "..\\SistemaVentasVendedor\\SistemaVentasVendedor\\Form1.cs",
+              "ViewState": "AgIAANgDAAAAAAAAAADwv/0DAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T01:53:33.654Z"
+              "WhenOpened": "2026-05-30T05:03:19.819Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "VendedoresController.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Controllers\\VendedoresController.cs",
-              "RelativeDocumentMoniker": "VentasAPI\\Controllers\\VendedoresController.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Controllers\\VendedoresController.cs",
-              "RelativeToolTip": "VentasAPI\\Controllers\\VendedoresController.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAcwLIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-10T17:17:16.692Z"
+              "DocumentIndex": 2,
+              "Title": "VentasAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\VentasAPI.csproj",
+              "RelativeDocumentMoniker": "VentasAPI\\VentasAPI.csproj",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\VentasAPI.csproj",
+              "RelativeToolTip": "VentasAPI\\VentasAPI.csproj",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-30T04:59:45.993Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
+              "Title": "SistemaVentasVendedor.slnx",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\SistemaVentasVendedor.slnx",
+              "RelativeDocumentMoniker": "VentasAPI\\SistemaVentasVendedor.slnx",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\SistemaVentasVendedor.slnx",
+              "RelativeToolTip": "VentasAPI\\SistemaVentasVendedor.slnx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002855|",
+              "WhenOpened": "2026-05-30T04:38:04.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "VentaRequest.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\DTOs\\VentaRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\DTOs\\VentaRequest.cs",
               "RelativeDocumentMoniker": "VentasAPI\\DTOs\\VentaRequest.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\DTOs\\VentaRequest.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\DTOs\\VentaRequest.cs",
               "RelativeToolTip": "VentasAPI\\DTOs\\VentaRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -114,11 +142,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Program.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Program.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Program.cs",
               "RelativeToolTip": "VentasAPI\\Program.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -126,23 +154,47 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "VentasController.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Controllers\\VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Controllers\\VentasController.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Controllers\\VentasController.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Controllers\\VentasController.cs",
               "RelativeToolTip": "VentasAPI\\Controllers\\VentasController.cs",
-              "ViewState": "AgIAALgAAAAAAAAAAAAUwNAAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAOMAAAAAAAAAAADwv/MAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-10T17:22:53.279Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 3,
+              "Title": "VentasAPI.http",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\VentasAPI.http",
+              "RelativeDocumentMoniker": "VentasAPI\\VentasAPI.http",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\VentasAPI.http",
+              "RelativeToolTip": "VentasAPI\\VentasAPI.http",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowBMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-13T01:32:35.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "VentasAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "VentasAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-30T04:48:43.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "TokenService.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Services\\TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Services\\TokenService.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Services\\TokenService.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Services\\TokenService.cs",
               "RelativeToolTip": "VentasAPI\\Services\\TokenService.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -150,24 +202,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "VentasAPI.http",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\VentasAPI.http",
-              "RelativeDocumentMoniker": "VentasAPI\\VentasAPI.http",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\VentasAPI.http",
-              "RelativeToolTip": "VentasAPI\\VentasAPI.http",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-05-13T01:32:35.068Z",
-              "EditorCaption": ""
+              "DocumentIndex": 8,
+              "Title": "VendedoresController.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Controllers\\VendedoresController.cs",
+              "RelativeDocumentMoniker": "VentasAPI\\Controllers\\VendedoresController.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Controllers\\VendedoresController.cs",
+              "RelativeToolTip": "VentasAPI\\Controllers\\VendedoresController.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAcwLIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:17:16.692Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
+              "Title": "ComisionService.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Services\\ComisionService.cs",
+              "RelativeDocumentMoniker": "VentasAPI\\Services\\ComisionService.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Services\\ComisionService.cs",
+              "RelativeToolTip": "VentasAPI\\Services\\ComisionService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T01:53:33.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Controllers\\AuthController.cs",
               "RelativeToolTip": "VentasAPI\\Controllers\\AuthController.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAuwBwAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -175,11 +238,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Venta.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Models\\Venta.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Models\\Venta.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Models\\Venta.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Models\\Venta.cs",
               "RelativeToolTip": "VentasAPI\\Models\\Venta.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -187,11 +250,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "Vendedor.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Models\\Vendedor.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Models\\Vendedor.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Models\\Vendedor.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Models\\Vendedor.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Models\\Vendedor.cs",
               "RelativeToolTip": "VentasAPI\\Models\\Vendedor.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -199,11 +262,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "VendedorRequest.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\DTOs\\VendedorRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\DTOs\\VendedorRequest.cs",
               "RelativeDocumentMoniker": "VentasAPI\\DTOs\\VendedorRequest.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\DTOs\\VendedorRequest.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\DTOs\\VendedorRequest.cs",
               "RelativeToolTip": "VentasAPI\\DTOs\\VendedorRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -211,11 +274,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Models\\Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Models\\Usuario.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Models\\Usuario.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Models\\Usuario.cs",
               "RelativeToolTip": "VentasAPI\\Models\\Usuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -223,11 +286,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "20260510174231_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Migrations\\20260510174231_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Migrations\\20260510174231_InitialCreate.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Migrations\\20260510174231_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Migrations\\20260510174231_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Migrations\\20260510174231_InitialCreate.cs",
               "RelativeToolTip": "VentasAPI\\Migrations\\20260510174231_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -235,11 +298,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "LoginRequest.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\DTOs\\LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\DTOs\\LoginRequest.cs",
               "RelativeDocumentMoniker": "VentasAPI\\DTOs\\LoginRequest.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\DTOs\\LoginRequest.cs",
               "RelativeToolTip": "VentasAPI\\DTOs\\LoginRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -247,11 +310,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Data\\ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "VentasAPI\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\Data\\ApplicationDbContext.cs",
               "RelativeToolTip": "VentasAPI\\Data\\ApplicationDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -259,11 +322,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 19,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\appsettings.json",
               "RelativeDocumentMoniker": "VentasAPI\\appsettings.json",
-              "ToolTip": "C:\\Users\\Kevin\\source\\repos\\SistemaVentasVendedor\\VentasAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Kevin\\Downloads\\Proyecto_Carpio\\VentasAPI\\appsettings.json",
               "RelativeToolTip": "VentasAPI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
